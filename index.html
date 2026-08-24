@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gran Turismo Calculator</title>
+  </head>
+  <body>
+    <div class="top-bar">
+      <div class="accessibility-controls">
+        <button id="btnAumentarFonte" title="Aumentar Fonte">A+</button>
+        <button id="btnDiminuirFonte" title="Diminuir Fonte">A-</button>
+        <button id="btnTema" title="ALternar Tema">🌙 Modo Escuro</button>
+      </div>
+    </div>
+
+    <main class="container">
+      
+      <header class="hero">
+        <span class="tag">GT4 • AUTOMOTIVE PERFORMANCE</span>
+        <h1>GRAN TURISMO CALCULATOR</h1>
+        <p>
+          EXPLORE O DESEMPENHO DOS CARROS DE GRAN TURISMO 4, COMPARE PESO E POTÊNCIA E DESCUBRA COMO A RELAÇÃO PESO/POTÊNCIA PODE INFLUENCIAR O DESEMPENHO DE UM VEÍCULO
+        </p>
+        <div class="image-wrapper">
+          <img src="https://i.redd.it/uzgv5ba2g7e81.jpg" alt="Carro AMG de pista">
+        </div>
+        <span class="image-credits">
+          Imagem ilustrativa • Uso educacional
+        </span>
+      </header>
+
+      <section class="card-grid">
+        <div class="card card-warning">
+          <h3>⚡ POTÊNCIA</h3>
+          <ul>
+            <li>
+              <strong>Mais potência:</strong>
+              maior capacidade de produzir força para acelerar o veículo.
+            </li>
+            <li>
+              <strong>Não é tudo:</strong>
+              um carro mais potente não necessariamente será o mais rápido.
+            </li>
+          </ul>
+        </div>
+
+        <div class="card card-success">
+          <h3>⚖ PESO</h3>
+          <ul>
+            <li>
+              <strong>Menor peso:</strong> pode favorecer aceleração, frenagem e comportamento nas curvas.
+            </li>
+            <li>
+              <strong>Equilíbrio:</strong> peso, potência, tração e configuração trabalham juntos.
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="game-card">
+        <h2>🏁 Calculadora de Relação Peso/Potência</h2>
+        <p>Descubra quantos quilogramas cada cavalo de potência precisa movimentar. Quanto menor resultado, mais favorável é a relação entre peso e potência.</p>
+
+        <div class="input-group">
+          <label for="pesoCarro">Peso do carro (kg):</label>
+
+          <div class="input-wrapper">
+            <input type="number" id="pesoCarro" placeholder="Ex:1200" min="1" step="1">
+          </div>
+        </div>
+
+        <div class="input-group">
+          <label for="potenciaCarro">Potência do carro (CV):</label>
+
+          <div class="input-wrapper">
+            <input type="number" id="potenciaCarro" placeholder="Ex: 300" min="1" step="1">
+
+            <button id="btnCalcular" class="btn-neon">CALCULAR DESEMPENHO</button>
+          </div>
+        </div>
+
+        <div id="resultado" class="result-box hidden">
+          <h3>⚡ Resultado da Análise</h3>
+          <p id="textoResultado"></p>
+          <p id="classificacaoResultado"></p>
+        </div>
+      </section>
+
+      <section class="game-card">
+        <h2>📐 Como funciona o cálculo?</h2>
+        <p>A relação peso/potência é calculada dividindo o peso do veículo pela sua potência.</p>
+
+        <div class="formula-box">
+          <strong>Relação Peso/Potência =</strong> <br> Peso do carro (kg) / Potência (CV)
+        </div>
+        <p>Por exemplo, um veículo com 1.200kg e 300cv possui uma relação de 4,00 kg/CV. Isso significa que cada cavalo de potência precisa movimentar aproximadamente 4 kg do veículo.</p>
+      </section>
+
+      <section class="game-card">
+        <h2>🚗 Garagem Gran Turismo 4</h2>
+        <p>Confira alguns carros presentes em Gran Turismo 4 e compare suas principais características.</p>
+
+        <div class="table-responsive">
+          <table class="gamer-table">
+            <thead>
+              <tr>
+                <th>Carro</th>
+                <th>Pontência</th>
+                <th>Peso</th>
+                <th>Tração</th>
+                <th>Peso/Potência</th>
+              </tr>
+            </thead>
+            
+            <tbody>
+              <tr>
+                <td><strong>Honda Civic Type R (EK) '97</strong></td>
+                <td>146 CV</td>
+                <td>1.050 kg</td>
+                <td>FF</td>
+                <td>7,19 kg/CV</td>
+              </tr>
+
+              <tr>
+                <td><strong>Toyota Supra RZ '97</strong></td>
+                <td>329 CV</td>
+                <td>1.510 kg</td>
+                <td>FR</td>
+                <td>4,59 kg/CV</td>
+              </tr>
+              
+              <tr>
+                <td><strong>Honda NSX Type R '02</strong></td>
+                <td>294 CV</td>
+                <td>1.270 kg</td>
+                <td>MR</td>
+                <td>4,32 kg/CV</td>
+              </tr>
+
+              <tr>
+                <td> <strong>Volkswagen New Beetle RSI '00</strong></td>
+                <td>228 CV</td>
+                <td>1.350 kg</td>
+                <td>4WD</td>
+                <td>5,92 kg/CV</td>
+              </tr>
+
+              <tr>
+                <td><strong>Nissan Skyline GT-R V-spec II (R34)'00</strong></td>
+                <td>280 CV</td>
+                <td>1.560 kg</td>
+                <td>4WD</td>
+                <td>5,57 kg/CV</td>
+              </tr>
+
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="card-grid">
+        <div class="card">
+            <h3>FF</h3>
+            <p><strong>Front Engine / Front Wheel Drive</strong></p>
+            <p>Motor e tração nas rodas dianteiras. É uma configuração comum em carros de rua e podem oferecer boa estabilidade e facilidade de condução.</p>
+        </div>
+
+        <div class="card">
+            <h3>FR</h3>
+            <p><strong>Front Engine / Rear Wheel Drive</strong></p>
+            <p>Motor dianterio com tração traseira. É uma configuração muito utilizada em carros esportivos e permite uma distribuição interessante entre aceleração e controle.</p>
+        </div>
+
+        <div class="card">
+            <h3>MR</h3>
+            <p><strong>Mid Engine / Rear Wheel Drive</strong></p>
+            <p>Motor localizado na região central com tração traseira. A distribuição de peso pode favorecer o comportamento do veículo nas curvas.</p>
+        </div>
+
+        <div class="card">
+            <h3>4WD</h3>
+            <p><strong>Four Wheel Drive</strong></p>
+            <p>Sistema que utiliza as quatro rodas para transmitir força ao solo, podendo proporcionar maior tração em diferentes condições.</p>
+        </div>
+      </section>
+
+      <section class="game-card conclusion-card">
+        <h2>🏆 O QUE FAZ UM CARRO SER RÁPIDO?</h2>
+        <p>Em Gran Turismo 4, desempenho não depende apenas da potência máxima de um veículo. Peso, relação peso/potência, tração, distribuição de massa e características do carro também influenciam seu comportamento na pista.</p>
+        <p>A relação peso/potência é uma maneira simples de comparar veículos, mas não representa sozinha todo o desempenho de um carro. Na prática, cada veículo possui características próprias que podem fazer diferença durante uma corrida.</p>
+
+        <div class="cta-box">
+            <a href="https://www.gran-turismo.com/"
+            target="_blank" rel="noopener noreferrer" class="btn-neon link-saibamais">CONHEÇA GRAN TURISMO</a>
+        </div>
+      </section>
+    </main>
+    <script src="./script.js"></script>
+  </body>
+</html>
